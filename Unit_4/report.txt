@@ -1,0 +1,11 @@
+SERVER LOG SUMMARY
+Lines: 25 Words: 155 Characters: 1270
+INFO: 15
+WARNING: 5
+ERROR: 5
+Top five alphabetic words:
+info: 15
+server: 10
+request: 10
+database: 10
+user: 5
